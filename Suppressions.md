@@ -18,7 +18,7 @@
         <div id="pagebody" valign="bottom">
             <div id="mainbody">
                 <P>It is possible to suppress the reporting of rule violations by adding suppression attributes within the source code. The syntax for these suppressions is similar to that for Visual Studio Code Analysis, or FxCop. For more information about Code Analysis suppressions, see the following article: <A href="http://msdn.microsoft.com/en-us/library/ms244717.aspx"><SPAN style="COLOR: blue">In Source Suppressions Overview</SPAN></A>.</P>
-                <P>StyleCop rule suppressions are registered in code using the <B>SuppressMessage</B> attribute. The <B>SuppressMessage </B>attribute is a conditional attribute, which is included in the IL metadata of your managed code assembly only if the CODE_ANALYSIS compilation symbol is defined at compile time.<o:p></o:p></SPAN></P>
+                <P>StyleCop rule suppressions are registered in code using the <B>SuppressMessage</B> attribute. The <B>SuppressMessage </B>attribute is a conditional attribute, which is included in the IL metadata of your managed code assembly only if the CODE_ANALYSIS compilation symbol is defined at compile time.</SPAN></P>
                 <P>We recommend using in-source suppressions on debug builds, in order to eliminate the possibility of mistakenly shipping the in-source suppression metadata and compromising execution or performance because of the metadata bloat.</P>
                 <P>The <B>SuppressMessage</B> attribute has the following format:</P>
                 <pre>[SuppressMessage(<span style="COLOR: #a31515">&quot;Rule Category&quot;</span>, <span 
@@ -46,11 +46,11 @@
                 <P>StyleCop supports suppression at the namespace level:</P>
                 <p>
                 <P style="LINE-HEIGHT: normal; MARGIN: 0in 0in 0pt; mso-layout-grid-align: none" class=MsoNormal><SPAN style="FONT-FAMILY: 'Courier New'; FONT-SIZE: 10pt; mso-no-proof: yes">[SuppressMessage(<SPAN style="COLOR: #a31515">"StyleCop.CSharp.DocumentationRules"</SPAN>, <SPAN style="COLOR: #a31515">"SA1600:ElementsMustBeDocumented", 
-                    Justification = &quot;This is OK here.&quot;</SPAN>)]<o:p></o:p></SPAN></P>
+                    Justification = &quot;This is OK here.&quot;</SPAN>)]</SPAN></P>
                 <P style="LINE-HEIGHT: normal; MARGIN: 0in 0in 0pt; mso-layout-grid-align: none" class=MsoNormal><SPAN style="FONT-FAMILY: 'Courier New'; COLOR: blue; FONT-SIZE: 10pt; mso-no-proof: yes">public<SPAN style="FONT-FAMILY: 'Courier New'; FONT-SIZE: 10pt; mso-no-proof: yes"> 
                     <SPAN style="COLOR: blue">namespace</SPAN> <SPAN style="COLOR: #2b91af">
                     StyleCopExample</SPAN></SPAN></SPAN></P>
-                <P style="LINE-HEIGHT: normal; MARGIN: 0in 0in 0pt; mso-layout-grid-align: none" class=MsoNormal>&nbsp;<SPAN style="FONT-FAMILY: 'Courier New'; FONT-SIZE: 10pt; mso-no-proof: yes">{<o:p></o:p></SPAN></P>
+                <P style="LINE-HEIGHT: normal; MARGIN: 0in 0in 0pt; mso-layout-grid-align: none" class=MsoNormal>&nbsp;<SPAN style="FONT-FAMILY: 'Courier New'; FONT-SIZE: 10pt; mso-no-proof: yes">{</SPAN></P>
                 <P style="LINE-HEIGHT: normal; MARGIN: 0in 0in 0pt; mso-layout-grid-align: none" class=MsoNormal>
                     &nbsp;&nbsp;&nbsp;
                     <SPAN style="FONT-FAMILY: 'Courier New'; COLOR: blue; FONT-SIZE: 10pt; mso-no-proof: yes">public</SPAN><SPAN style="FONT-FAMILY: 'Courier New'; FONT-SIZE: 10pt; mso-no-proof: yes"> <SPAN style="COLOR: blue">class</SPAN> <SPAN style="COLOR: #2b91af">MyUndocumentedClass</SPAN></SPAN></P>
