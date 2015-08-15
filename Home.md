@@ -1,5 +1,4 @@
-StyleCop documentation for rules
-
+- StyleCop documentation for rules
     - [[Documentation Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Documentation-Rules]] 
     - [[Layout Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Layout-Rules]] 
     - [[Maintainability Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Maintainability-Rules]]
