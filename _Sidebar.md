@@ -1,2 +1,3 @@
-	- Documentation Rules		
-		- [[SA1600|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1600]]
+- Rules
+    - Documentation Rules		
+        - [[SA1600|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1600]]
