@@ -51,7 +51,7 @@
         - [[SA1648|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1648]]
         - [[SA1649|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1649]]
         - [[SA1650|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1650]]
-    - Layout Rules
+    - [[Layout Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Layout-Rules]] 
         - [[SA1500|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1500]]
         - [[SA1501|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1501]]
         - [[SA1502|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1502]]
@@ -71,7 +71,7 @@
         - [[SA1516|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1516]]
         - [[SA1517|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1517]]
         - [[SA1518|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1518]]
-    - Maintainability Rules
+    - [[Maintainability Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Maintainability-Rules]]
         - [[SA1119|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1119]]    
         - [[SA1400|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1400]]
         - [[SA1401|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1401]]
@@ -85,7 +85,7 @@
         - [[SA1409|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1409]]
         - [[SA1410|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1410]]
         - [[SA1411|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1411]]
-    - Naming Rules
+    - [[Naming Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Naming-Rules]]
         - [[SA1300|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1300]]
         - [[SA1301|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1301]]
         - [[SA1302|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1302]]
@@ -98,7 +98,7 @@
         - [[SA1309|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1309]]
         - [[SA1310|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1310]]
         - [[SA1311|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1311]]
-    - Ordering Rules
+    - [[Ordering Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Ordering-Rules]]
         - [[SA1200|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1200]]
         - [[SA1201|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1201]]
         - [[SA1202|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1202]]
@@ -115,7 +115,7 @@
         - [[SA1213|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1213]]
         - [[SA1214|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1214]]
         - [[SA1215|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1215]]
-    - Readability Rules
+    - [[Readability Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Readability-Rules]]
         - [[SA1100|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1100]]
         - [[SA1101|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1101]]
         - [[SA1102|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1102]]
@@ -142,7 +142,7 @@
         - [[SA1124|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1124]]
         - [[SA1125|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1125]]
         - [[SA1126|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1126]]
-    - Spacing Rules
+    - [[Spacing Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Spacing-Rules]]
         - [[SA1000|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1000]]
         - [[SA1001|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1001]]
         - [[SA1002|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1002]]
@@ -171,5 +171,4 @@
         - [[SA1025|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1025]]
         - [[SA1026|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1026]]
         - [[SA1027|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1027]]
-    - StyleCop Rules
-    - Supressions
+    - [[Suppressions|https://github.com/ptittof57/Visual-StyleCop/wiki/Suppressions]]
