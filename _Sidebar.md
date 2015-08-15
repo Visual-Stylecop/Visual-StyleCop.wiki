@@ -1,5 +1,5 @@
 - Main Menu
-    - Sub Menu
-    - Sub Menu 2
+    - [[Sub Menu 1|WikiLink]]
+    - [[Sub Menu 2|WikiLink]]
 - Main Menu 1
     - Sub Menu 3
