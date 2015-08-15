@@ -19,7 +19,7 @@
                 <P><A href="SA1202">SA1202: ElementsMustBeOrderedByAccess</A></P>
                 <P><A href="SA1203">SA1203: ConstantsMustAppearBeforeFields</A></P>
                 <P><A href="SA1204">SA1204: StaticElementsMustAppearBeforeInstanceElements</A></P>
-                <P><A href="SA1205">SA1205: PartialElementsMustDeclareAccess</A></P>                
+                <P><A href="SA1205">SA1205: PartialElementsMustDeclareAccess</A></P>
                 <P><A href="SA1206">SA1206: DeclarationKeywordsMustFollowOrder</A></P>
                 <P><A href="SA1207">SA1207: ProtectedMustComeBeforeInternal</A></P>
                 <P><A href="SA1208">SA1208: SystemUsingDirectivesMustBePlacedBeforeOtherUsingDirectives</A></P>
