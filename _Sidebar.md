@@ -1,6 +1,5 @@
-Rules
-    - Documentation Rules		
-        - [[SA1600|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1600]]
+	- Documentation Rules		
+		- [[SA1600|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1600]]
 		- [[SA1601|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1601]]
 		- [[SA1602|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1602]]
 		- [[SA1603|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1603]]
