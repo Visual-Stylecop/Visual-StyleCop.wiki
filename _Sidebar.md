@@ -1,5 +1,5 @@
-- Main Menu
-    - [[Sub Menu 1|https://github.com/ptittof57/Visual-StyleCop/wiki]]
-    - [[Sub Menu 2|WikiLink]]
+- Rules
+    - [[SA1000|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1000]]
+    - [[SA1001|https://github.com/ptittof57/Visual-StyleCop/wiki/SA1001]]
 - Main Menu 1
     - Sub Menu 3
