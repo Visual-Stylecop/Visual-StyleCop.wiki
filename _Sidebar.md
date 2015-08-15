@@ -1,5 +1,5 @@
 - Main Menu
-    - [[Sub Menu 1|WikiLink]]
+    - [[Sub Menu 1|https://github.com/ptittof57/Visual-StyleCop/wiki]]
     - [[Sub Menu 2|WikiLink]]
 - Main Menu 1
     - Sub Menu 3
