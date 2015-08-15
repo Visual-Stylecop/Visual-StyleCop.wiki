@@ -28,8 +28,8 @@
                 <P><A href="SA1211">SA1211: UsingAliasDirectivesMustBeOrderedAlphabeticallyByAliasName</A></P>
                 <P><A href="SA1212">SA1212: PropertyAccessorsMustFollowOrder</A></P>
                 <P><A href="SA1213">SA1213: EventAccessorsMustFollowOrder</a></P>
-                <P><A href="SA1214">SA1214: StaticReadonlyElementsMustAppearBeforeStaticNonReadonlyElements</a></P>
-                <P><A href="SA1215">SA1215: InstanceReadonlyElementsMustAppearBeforeInstanceNonReadonlyElements</a></P></div>
+                <P><A href="SA1214">SA1214: StaticReadonlyElementsMustAppearBeforeStaticNonReadonlyElements</a</P>
+                <P><A href="SA1215">SA1215:InstanceReadonlyElementsMustAppearBeforeInstanceNonReadonlyElements</a></P></div>
         </div>
     </body>
 </html>
