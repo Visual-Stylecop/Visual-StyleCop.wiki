@@ -13,3 +13,4 @@
     - [[Authoring a custom styleCop rule|https://github.com/ptittof57/Visual-StyleCop/wiki/Authoring-a-Custom-StyleCop-Rule]]
     - [[Authoring rules metadata|https://github.com/ptittof57/Visual-StyleCop/wiki/Authoring-Rules-Metadata]]
     - [[Custom CSharp Language Service|https://github.com/ptittof57/Visual-StyleCop/wiki/Custom-CSharp-Language-Service]]
+    - [[Custom MSBuild Integration|https://github.com/ptittof57/Visual-StyleCop/wiki/Custom-MSBuild-Integration]]
