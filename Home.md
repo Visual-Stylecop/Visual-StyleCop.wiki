@@ -28,9 +28,9 @@
     - [[Writing Custom Rules for StyleCop|https://github.com/ptittof57/Visual-StyleCop/wiki/Writing-Custom-Rules-for-StyleCop]]
 
 - <H2>CSharp Language Specification</H2>
-   - [[Version 5.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%205.0.docx]]
-   - [[Version 4.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%204.0.docx]]
-   - [[Version 3.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%203.0.docx]]
+   - [[Version 5.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%205.0.docx?raw=true]]
+   - [[Version 4.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%204.0.docx?raw=true]]
+   - [[Version 3.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%203.0.docx?raw=true]]
 
 - <H2>Offline consultation</H2>
     - [[CHM File|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/StyleCop%20-%20Version%204.7.49.chm?raw=true]]
