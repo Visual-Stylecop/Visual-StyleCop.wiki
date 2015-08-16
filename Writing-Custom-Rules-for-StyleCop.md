@@ -17,7 +17,7 @@
             <p>
               The first step in creating a custom StyleCop rules analyzer is to create a new class library containing the
               code which executes the rules. To learn how to create a new StyleCop rules analyzer class, see the
-              <span sdata="link"><a href="_Authoring a Custom StyleCop Rule.htm">Authoring a Custom StyleCop Rule</a></span> topic.
+              <span sdata="link"><a href="Authoring-a-Custom-StyleCop-Rule">Authoring a Custom StyleCop Rule</a></span> topic.
             </p>
             <p>
               The project containing your custom rules analyzer must also contain an Xml file which describes the 
