@@ -39,7 +39,7 @@
     <h3 class="procedureSubHeading">Building a Custom StyleCop Settings Page</h3><div class="subSection"><ol><li>
             <p>
               Before creating a custom settings page, define the properties the user will configure on the page,
-              as described in the <span sdata="link"><a href="-Adding-Custom-Rule-Settings">Adding Custom Rule Settings</a></span> topic.
+              as described in the <span sdata="link"><a href="Adding-Custom-Rule-Settings">Adding Custom Rule Settings</a></span> topic.
             </p>
         </li><li>
             <p>
