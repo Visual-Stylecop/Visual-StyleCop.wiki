@@ -117,7 +117,7 @@
         </p>
         <p>
           For non-boolean properties, or boolean properties with the DisplaySettings attribute set to false, custom UI must be written to expose
-          the property to the end-user. To learn how to expose properties on a custom settings page, see the <span sdata="link"><a href="_Adding a Custom StyleCop Settings Page.htm">Adding a Custom StyleCop Settings Page</a></span> page.
+          the property to the end-user. To learn how to expose properties on a custom settings page, see the <span sdata="link"><a href="Adding-a-Custom-StyleCop-Settings-Page">Adding a Custom StyleCop Settings Page</a></span> page.
         </p>
         <p>
           Once a property has been defined within an analyzer's metadata Xml file, the property value can be read within the rule analyzer code through the 
