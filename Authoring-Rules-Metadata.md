@@ -12,7 +12,7 @@
         format of a custom rules analyzer Xml metadata file.
       </p>
       <p>
-        To learn how to author a custom StyleCop rules analyzer, see the <span sdata="link"><a href="_Writing Custom Rules for StyleCop.htm">Writing Custom Rules for StyleCop</a></span> 
+        To learn how to author a custom StyleCop rules analyzer, see the <span sdata="link"><a href="Writing-Custom-Rules-for-StyleCop">Writing Custom Rules for StyleCop</a></span> 
         topic.
       </p>
     </div>
@@ -63,7 +63,7 @@
         </p>
         <p>
           To expose custom settings which the end-user can configure to control the behavior of your custom rules,
-          see the <span sdata="link"><a href="_Adding Custom Rule Settings.htm">Adding Custom Rule Settings</a></span> page.
+          see the <span sdata="link"><a href="Adding-Custom-Rule-Settings">Adding Custom Rule Settings</a></span> page.
         </p>
       </div>
 </div>
