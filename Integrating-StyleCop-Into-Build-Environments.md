@@ -14,15 +14,15 @@
     </div>
     <h1 class="heading"><span onclick="ExpandCollapse(sectionToggle0)" style="cursor:default;" onkeypress="ExpandCollapse_CheckKey(sectionToggle0, event)" tabindex="0">MSBuild Integration</span></h1><div id="sectionSection0" class="section" name="collapseableSection" style="">
         <p>
-          Learn how to integrate StyleCop into an MSBuild-based build system using the standard StyleCop MSBuild task: <span sdata="link"><a href="_Integrating StyleCop into MSBuild.htm">Integrating StyleCop into MSBuild</a></span>
+          Learn how to integrate StyleCop into an MSBuild-based build system using the standard StyleCop MSBuild task: <span sdata="link"><a href="Integrating-StyleCop-into-MSBuild">Integrating StyleCop into MSBuild</a></span>
         </p>
         <p>
-          Learn how to create a custom MSBuild wrapper for StyleCop to enable more advanced scenarios: <span sdata="link"><a href="_Custom MSBuild Integration.htm">Custom MSBuild Integration</a></span>
+          Learn how to create a custom MSBuild wrapper for StyleCop to enable more advanced scenarios: <span sdata="link"><a href="Custom-MSBuild-Integration">Custom MSBuild Integration</a></span>
         </p>
       </div>
     <h1 class="heading"><span onclick="ExpandCollapse(sectionToggle1)" style="cursor:default;" onkeypress="ExpandCollapse_CheckKey(sectionToggle1, event)" tabindex="0">Custom Build Integration</span></h1><div id="sectionSection1" class="section" name="collapseableSection" style="">
         <p>
-          Learn how to write a custom wrapper for StyleCop to integrate the tool into a custom build environment: <span sdata="link"><a href="_Hosting StyleCop in a Custom Environment.htm">Hosting StyleCop in a Custom Environment</a></span>
+          Learn how to write a custom wrapper for StyleCop to integrate the tool into a custom build environment: <span sdata="link"><a href="Hosting-StyleCop-in-a-Custom-Environment">Hosting StyleCop in a Custom Environment</a></span>
         </p>
       </div>
 </div>
