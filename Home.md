@@ -11,4 +11,6 @@
 - [[Download CHM|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/StyleCop%20-%20Version%204.7.49.chm?raw=true]]
 
 - CSharp Language Specification
-   - [[5.0|http://www.microsoft.com/en-us/download/details.aspx?id=7029]]
+   - [[Version 5.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%205.0.docx]]
+   - [[Version 4.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%204.0.docx]]
+   - [[Version 3.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%203.0.docx]]
