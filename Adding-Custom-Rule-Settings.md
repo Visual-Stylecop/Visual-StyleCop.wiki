@@ -17,7 +17,7 @@
       </p>
       <p>
         This article describes how to add settable properties to your custom rules analyzer. To learn how to create a 
-        custom StyleCop rules analyzer, see the <span sdata="link"><a href="_Writing Custom Rules for StyleCop.htm">Writing Custom Rules for StyleCop</a></span>
+        custom StyleCop rules analyzer, see the <span sdata="link"><a href="Writing-Custom-Rules-for-StyleCop">Writing Custom Rules for StyleCop</a></span>
         article.
       </p>
     </div>
