@@ -8,4 +8,4 @@
     - [[Spacing Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Spacing-Rules]]
     - [[Suppressions|https://github.com/ptittof57/Visual-StyleCop/wiki/Suppressions]]
 
-- [[Download CHM|https://github.com/ptittof57/Visual-StyleCop/blob/master/Project/Docs/StyleCop%20-%20Version%204.7.49.chm]]
+- [[Download CHM|https://github.com/ptittof57/Visual-StyleCop/blob/master/Project/Docs/StyleCop%20-%20Version%204.7.49.chm?raw=true]]
