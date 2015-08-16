@@ -10,3 +10,4 @@
 - <H2>SDK</H2>
     - [[Adding a custom StyleCop settings page|https://github.com/ptittof57/Visual-StyleCop/wiki/Adding-a-Custom-StyleCop-Settings-Page]]
     - [[Adding custom rule settings|https://github.com/ptittof57/Visual-StyleCop/wiki/Adding-Custom-Rule-Settings]]
+    - [[Authoring a custom styleCop rule|https://github.com/ptittof57/Visual-StyleCop/wiki/Authoring-a-Custom-StyleCop-Rule]]
