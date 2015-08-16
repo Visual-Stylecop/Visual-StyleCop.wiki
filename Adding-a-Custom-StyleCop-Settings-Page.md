@@ -33,13 +33,13 @@
       </p>
       <p>
         This topic assumes that you have already built a custom StyleCop rules project, as described within the
-        <span sdata="link"><a href="_Writing Custom Rules for StyleCop.htm">Writing Custom Rules for StyleCop</a></span> topic.
+        <span sdata="link"><a href="Writing-Custom-Rules-for-StyleCop">Writing Custom Rules for StyleCop</a></span> topic.
       </p>
     </div>
     <h3 class="procedureSubHeading">Building a Custom StyleCop Settings Page</h3><div class="subSection"><ol><li>
             <p>
               Before creating a custom settings page, define the properties the user will configure on the page,
-              as described in the <span sdata="link"><a href="_Adding Custom Rule Settings.htm">Adding Custom Rule Settings</a></span> topic.
+              as described in the <span sdata="link"><a href="-Adding-Custom-Rule-Settings">Adding Custom Rule Settings</a></span> topic.
             </p>
         </li><li>
             <p>
