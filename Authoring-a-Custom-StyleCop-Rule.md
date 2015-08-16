@@ -153,7 +153,7 @@ public override void AnalyzeDocument(CodeDocument document)
       </div>
     <h1 class="heading"><span onclick="ExpandCollapse(sectionToggle1)" style="cursor:default;" onkeypress="ExpandCollapse_CheckKey(sectionToggle1, event)" tabindex="0">Completing the Custom Rules Analyzer</span></h1><div id="sectionSection1" class="section" name="collapseableSection" style="">
         <p>
-          To learn how to complete the custom rules analyzer and install it, read the <span sdata="link"><a href="_Writing Custom Rules for StyleCop.htm">Writing Custom Rules for StyleCop</a></span> topic.
+          To learn how to complete the custom rules analyzer and install it, read the <span sdata="link"><a href="Writing-Custom-Rules-for-StyleCop">Writing Custom Rules for StyleCop</a></span> topic.
         </p>
       </div>
     <h1 class="heading"><span onclick="ExpandCollapse(exampleToggle)" style="cursor:default;" onkeypress="ExpandCollapse_CheckKey(exampleToggle, event)" tabindex="0">Example</span></h1><div id="exampleSection" class="section" name="collapseableSection" style="">
