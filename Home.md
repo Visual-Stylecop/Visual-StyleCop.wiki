@@ -1,6 +1,9 @@
 
 <H3>Please note that some pages  must be updated.</H3>
 
+-   <H2>User Guide</H2>
+    - [[Download|https://github.com/ptittof57/Visual-StyleCop/wiki/Documentation-Rules]]
+
 -   <H2>Documentation for rules</H2>
     - [[Documentation Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Documentation-Rules]] 
     - [[Layout Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Layout-Rules]] 
