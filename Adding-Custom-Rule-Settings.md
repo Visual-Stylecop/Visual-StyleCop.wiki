@@ -29,7 +29,7 @@
           when the tool is run.
         </p>
         <p>
-          To add a custom property for a rules analyzer, open the rule analyzer's <span sdata="link"><a href="_Authoring Rules Metadata.htm">Authoring Rules Metadata</a></span>, 
+          To add a custom property for a rules analyzer, open the rule analyzer's <span sdata="link"><a href="Authoring-Rules-Metadata">Authoring Rules Metadata</a></span>, 
           and add a Properties section, as shown below:
         </p>
         <p>
