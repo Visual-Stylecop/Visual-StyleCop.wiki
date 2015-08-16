@@ -8,7 +8,7 @@
     - [[Spacing Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Spacing-Rules]]
     - [[Suppressions|https://github.com/ptittof57/Visual-StyleCop/wiki/Suppressions]]
 
-- <H2>CSharp Language Specification<2H2>
+- <H2>CSharp Language Specification</H2>
    - [[Version 5.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%205.0.docx]]
    - [[Version 4.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%204.0.docx]]
    - [[Version 3.0|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/CSharp%20Language%20Specification/CSharp%20Language%20Specification%203.0.docx]]
