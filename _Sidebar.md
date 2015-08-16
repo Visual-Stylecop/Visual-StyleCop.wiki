@@ -16,3 +16,4 @@
     - [[Custom MSBuild Integration|https://github.com/ptittof57/Visual-StyleCop/wiki/Custom-MSBuild-Integration]]
     - [[Hosting StyleCop in a Custom Environment|https://github.com/ptittof57/Visual-StyleCop/wiki/Hosting-StyleCop-in-a-Custom-Environment]]
     - [[Installing a Custom Rule|https://github.com/ptittof57/Visual-StyleCop/wiki/Installing-a-Custom-Rule]]
+    - [[Integrating StyleCop Into Build Environments|https://github.com/ptittof57/Visual-StyleCop/wiki/Integrating-StyleCop-Into-Build-Environments]]
