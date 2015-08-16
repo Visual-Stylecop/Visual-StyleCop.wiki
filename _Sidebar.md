@@ -1,4 +1,6 @@
 - <H2>[[Home|https://github.com/ptittof57/Visual-StyleCop/wiki]]</H2>
+- <H2>User Guide</H2>
+    - [[Download|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/StyleCop%20User%20Guide.docx?raw=true]]
 - <H2>Rules</H2>
     - [[Documentation Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Documentation-Rules]] 
     - [[Layout Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Layout-Rules]] 
