@@ -15,7 +15,7 @@
         also contains a well-formatted Xml metadata document with the same name as the rule class.
       </p>
       <p>
-        To learn how to author a custom StyleCop rules analyzer, see the <span sdata="link"><a href="_Writing Custom Rules for StyleCop.htm">Writing Custom Rules for StyleCop</a></span>
+        To learn how to author a custom StyleCop rules analyzer, see the <span sdata="link"><a href="Writing-Custom-Rules-for-StyleCop">Writing Custom Rules for StyleCop</a></span>
         topic.
       </p>
     </div>
