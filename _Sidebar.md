@@ -14,3 +14,4 @@
     - [[Authoring rules metadata|https://github.com/ptittof57/Visual-StyleCop/wiki/Authoring-Rules-Metadata]]
     - [[Custom CSharp Language Service|https://github.com/ptittof57/Visual-StyleCop/wiki/Custom-CSharp-Language-Service]]
     - [[Custom MSBuild Integration|https://github.com/ptittof57/Visual-StyleCop/wiki/Custom-MSBuild-Integration]]
+    - [[Hosting StyleCop in a Custom Environment|https://github.com/ptittof57/Visual-StyleCop/wiki/Hosting-StyleCop-in-a-Custom-Environment]]
