@@ -1,4 +1,4 @@
-- Rules
+- <H2>Rules</H2>
     - [[Documentation Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Documentation-Rules]] 
     - [[Layout Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Layout-Rules]] 
     - [[Maintainability Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Maintainability-Rules]]
@@ -7,3 +7,5 @@
     - [[Readability Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Readability-Rules]]
     - [[Spacing Rules|https://github.com/ptittof57/Visual-StyleCop/wiki/Spacing-Rules]]
     - [[Suppressions|https://github.com/ptittof57/Visual-StyleCop/wiki/Suppressions]]
+- <H2>SDK</H2>
+    - [[Adding a custom StyleCop settings page|https://github.com/ptittof57/Visual-StyleCop/wiki/Adding-a-Custom-StyleCop-Settings-Page]]
