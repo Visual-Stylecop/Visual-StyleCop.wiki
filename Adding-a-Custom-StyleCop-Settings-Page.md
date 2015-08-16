@@ -6,11 +6,6 @@
   <body>
     <div id="header">
       <table id="bottomTable" cellpadding="0" cellspacing="0">
-        <tr id="headerTableRow1">
-          <td align="left">
-            <span id="runningHeaderText" />
-          </td>
-        </tr>
         <tr id="headerTableRow2">
           <td align="left">
             <span id="nsrTitle">Adding a Custom StyleCop Settings Page</span>
@@ -18,7 +13,7 @@
         </tr>
         <tr id="headerTableRow3">
           <td align="left">
-            <a href="#exampleToggle" onclick="OpenSection(exampleToggle)">Example</a>  
+            <a href="#exampleSection">Example</a>  
   </td>
         </tr>
       </table>
@@ -296,7 +291,13 @@ namespace MyCustomNamespace
             this.tabControl.DirtyChanged();
         }
     }
-}</pre></td></tr></table></span></div>
+}
+</pre>
+</td>
+</tr>
+</table>
+</span>
+</div>
     </div>
 </div>
     </div>
