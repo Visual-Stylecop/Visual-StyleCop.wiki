@@ -18,3 +18,4 @@
     - [[Installing a Custom Rule|https://github.com/ptittof57/Visual-StyleCop/wiki/Installing-a-Custom-Rule]]
     - [[Integrating StyleCop Into Build Environments|https://github.com/ptittof57/Visual-StyleCop/wiki/Integrating-StyleCop-Into-Build-Environments]]
     - [[Integrating StyleCop into MSBuild|https://github.com/ptittof57/Visual-StyleCop/wiki/Integrating-StyleCop-into-MSBuild]]
+    - [[Writing Custom Rules for StyleCop|https://github.com/ptittof57/Visual-StyleCop/wiki/Writing-Custom-Rules-for-StyleCop]]
