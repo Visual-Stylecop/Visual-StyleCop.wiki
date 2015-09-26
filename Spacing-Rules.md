@@ -42,7 +42,8 @@
                 <P><A href="SA1024">SA1024: ColonsMustBeSpacedCorrectly</A></P>
                 <P><A href="SA1025">SA1025: CodeMustNotContainMultipleWhitespaceInARow</A></P>
                 <P><A href="SA1026">SA1026: CodeMustNotContainSpaceAfterNewKeywordInImplicitlyTypedArrayAllocation</A></P>
-                <P><A href="SA1027">SA1027: TabsMustNotBeUsed</A></P> 
+                <P><A href="SA1027">SA1027: TabsMustNotBeUsed</A></P>
+                <P><A href="SA1029">SA1029: DoNotSplitNullConditionalOperators</A></P>  
             </div>
         </div>
     </body>
