@@ -2,7 +2,7 @@
 <H3>Please note that some pages  must be updated.</H3>
 
 -   <H2>FAQ</H2>
-    - [[Cleaning Install|https://github.com/Visual-Stylecop/Visual-StyleCop/wiki/Clean-Install]]
+    - [[Cleaning Install|https://github.com/Visual-Stylecop/Visual-StyleCop/wiki/Cleaning-Install]]
 
 -   <H2>User Guide</H2>
     - [[Download|https://github.com/Visual-Stylecop/Visual-StyleCop/blob/master/Docs/StyleCop%20User%20Guide.docx?raw=true]]
