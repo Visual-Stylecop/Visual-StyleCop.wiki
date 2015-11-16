@@ -1,4 +1,6 @@
 - <H2>[[Home|https://github.com/ptittof57/Visual-StyleCop/wiki]]</H2>
+- <H2>FAQ</H2>
+    - [[Clean Install|https://github.com/Visual-Stylecop/Visual-StyleCop/wiki/Clean-Install]]
 - <H2>User Guide</H2>
     - [[Download|https://github.com/ptittof57/Visual-StyleCop/blob/master/Docs/StyleCop%20User%20Guide.docx?raw=true]]
 - <H2>Rules</H2>
