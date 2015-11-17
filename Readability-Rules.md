@@ -40,7 +40,6 @@
                 <P><A href="SA1124">SA1124: DoNotUseRegions</A></P>
                 <P><A href="SA1125">SA1125: UseShorthandForNullableTypes</A></P>
                 <P><A href="SA1126">SA1126: PrefixCallsCorrectly</A></P>
-                <P><A href="SA1127">SA1127: AvoidStringFormatUseStringInterpolation</A></P>
             </div>
          </div>
     </body>
