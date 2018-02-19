@@ -87,7 +87,7 @@ public override void AnalyzeDocument(CodeDocument document)
     CsDocument csharpDocument = (CsDocument)document;
     if (csharpDocument.RootElement != null &amp;&amp; !csharpDocument.RootElement.Generated)
     {
-        csdocument.WalkDocument(
+        csharpDocument.WalkDocument(
             new CodeWalkerElementVisitor&lt;object&gt;(this.VisitElement),
             new CodeWalkerStatementVisitor&lt;object&gt;(this.VisitStatement),
             new CodeWalkerExpressionVisitor&lt;object&gt;(this.VisitExpression));
