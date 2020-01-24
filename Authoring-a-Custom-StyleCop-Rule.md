@@ -135,7 +135,7 @@ private bool VisitStatement(Statement statement, Expression parentExpression, St
 public override void AnalyzeDocument(CodeDocument document)
 {
     CsDocument csharpDocument = (CsDocument)document;
-
+ &nbsp; &nbsp;
     // Loop through all of the tokens in the document.
     for (Node&lt;CsToken&gt; tokenNode = document.Tokens.First; tokenNode != null; tokenNode = tokenNode.Next)
     {
@@ -165,7 +165,7 @@ public class AccessModifiers : SourceAnalyzer
     public AccessModifiers()
     {
     }
-
+ &nbsp; &nbsp;
     public override void AnalyzeDocument(CodeDocument document)
     {
         CsDocument csdocument = (CsDocument)document;
@@ -177,7 +177,7 @@ public class AccessModifiers : SourceAnalyzer
                 null);
         }
     }
-
+ &nbsp; &nbsp;
     private bool VisitElement(CsElement element, CsElement parentElement, object context)
     {
         // Make sure this element is not generated.
