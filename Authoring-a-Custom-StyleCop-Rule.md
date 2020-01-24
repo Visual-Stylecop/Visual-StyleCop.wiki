@@ -30,12 +30,15 @@
         </p>
         <p>
           <div class="code"><span codeLanguage="other"><table width="100%" cellspacing="0" cellpadding="0"><tr><th><span class="copyCode" onclick="CopyCode(this)" onkeypress="CopyCode_CheckKey(this, event)" onmouseover="ChangeCopyCodeIcon(this)" onmouseout="ChangeCopyCodeIcon(this)" tabindex="0">Code</span></th></tr><tr><td colspan="2"><pre>
+
+```csharp
 [SourceAnalyzer(typeof(CsParser))]
 public class MyCustomRules : SourceAnalyzer
 {
     // Implements one or more custom rules.
 }
-          </pre></td></tr></table></span></div>
+```
+</pre></td></tr></table></span></div>
         </p>
         <p>
           Next, implement an override of the <span sdata="cer" target="M:StyleCop.SourceAnalyzer.AnalyzeDocument(StyleCop.CodeDocument)"><a href="M_StyleCop_SourceAnalyzer_AnalyzeDocument.htm">AnalyzeDocument(CodeDocument)</a></span>
@@ -46,18 +49,21 @@ public class MyCustomRules : SourceAnalyzer
         </p>
         <p>
           <div class="code"><span codeLanguage="other"><table width="100%" cellspacing="0" cellpadding="0"><tr><th><span class="copyCode" onclick="CopyCode(this)" onkeypress="CopyCode_CheckKey(this, event)" onmouseover="ChangeCopyCodeIcon(this)" onmouseout="ChangeCopyCodeIcon(this)" tabindex="0">Code</span></th></tr><tr><td colspan="2"><pre>
+
+```csharp
 [SourceAnalyzer(typeof(CsParser))]
 public class CustomRules : SourceAnalyzer
 {
     public override void AnalyzeDocument(CodeDocument document)
     {
         CsDocument csharpDocument = (CsDocument)document;
-        if (csharpDocument.RootElement != null &amp;&amp; !csharpDocument.RootElement.Generated)
+        if (csharpDocument.RootElement != null && !csharpDocument.RootElement.Generated)
         {
             // Run the custom rules against the code.
         }
     }
 }
+```
 </pre></td></tr></table></span></div>
         </p>
         <p>
@@ -82,17 +88,21 @@ public class CustomRules : SourceAnalyzer
         </p>
         <p>
           <div class="code"><span codeLanguage="other"><table width="100%" cellspacing="0" cellpadding="0"><tr><th><span class="copyCode" onclick="CopyCode(this)" onkeypress="CopyCode_CheckKey(this, event)" onmouseover="ChangeCopyCodeIcon(this)" onmouseout="ChangeCopyCodeIcon(this)" tabindex="0">Code</span></th></tr><tr><td colspan="2"><pre>
+
+```csharp
 public override void AnalyzeDocument(CodeDocument document)
 {
     CsDocument csharpDocument = (CsDocument)document;
-    if (csharpDocument.RootElement != null &amp;&amp; !csharpDocument.RootElement.Generated)
+    if (csharpDocument.RootElement != null && !csharpDocument.RootElement.Generated)
     {
         csharpDocument.WalkDocument(
-            new CodeWalkerElementVisitor&lt;object&gt;(this.VisitElement),
-            new CodeWalkerStatementVisitor&lt;object&gt;(this.VisitStatement),
-            new CodeWalkerExpressionVisitor&lt;object&gt;(this.VisitExpression));
+            new CodeWalkerElementVisitor<object>(this.VisitElement),
+            new CodeWalkerStatementVisitor<object>(this.VisitStatement),
+            new CodeWalkerExpressionVisitor<object>(this.VisitExpression));
     }
-}</pre></td></tr></table></span></div>
+}
+```
+</pre></td></tr></table></span></div>
         </p>
         <p>
           In the previous example, the VisitElement method will be called for every element discovered in the code,
@@ -109,13 +119,17 @@ public override void AnalyzeDocument(CodeDocument document)
         </p>
         <p>
           <div class="code"><span codeLanguage="other"><table width="100%" cellspacing="0" cellpadding="0"><tr><th><span class="copyCode" onclick="CopyCode(this)" onkeypress="CopyCode_CheckKey(this, event)" onmouseover="ChangeCopyCodeIcon(this)" onmouseout="ChangeCopyCodeIcon(this)" tabindex="0">Code</span></th></tr><tr><td colspan="2"><pre>
+
+```csharp
 private bool VisitStatement(Statement statement, Expression parentExpression, Statement parentStatement, CsElement parentElement, object context)
 {
-    if (statement.StatementType == StatementType.Block &amp;&amp; statement.ChildStatements.Count == 0)
+    if (statement.StatementType == StatementType.Block && statement.ChildStatements.Count == 0)
     {
         this.AddViolation(parentElement, statement.LineNumber, "BlockStatementsShouldNotBeEmpty");
     }
-}</pre></td></tr></table></span></div>
+}
+```
+</pre></td></tr></table></span></div>
         </p>
         <p>
           The code example above also illustrates how to file a violation against the code. In this example, a custom
@@ -132,19 +146,23 @@ private bool VisitStatement(Statement statement, Expression parentExpression, St
         </p>
         <p>
           <div class="code"><span codeLanguage="other"><table width="100%" cellspacing="0" cellpadding="0"><tr><th><span class="copyCode" onclick="CopyCode(this)" onkeypress="CopyCode_CheckKey(this, event)" onmouseover="ChangeCopyCodeIcon(this)" onmouseout="ChangeCopyCodeIcon(this)" tabindex="0">Code</span></th></tr><tr><td colspan="2"><pre>
+
+```csharp
 public override void AnalyzeDocument(CodeDocument document)
 {
     CsDocument csharpDocument = (CsDocument)document;
- &nbsp; &nbsp;
+
     // Loop through all of the tokens in the document.
-    for (Node&lt;CsToken&gt; tokenNode = document.Tokens.First; tokenNode != null; tokenNode = tokenNode.Next)
+    for (Node<CsToken>; tokenNode = document.Tokens.First; tokenNode != null; tokenNode = tokenNode.Next)
     {
         if (tokenNode.Value.CsTokenType == CsTokenType.String)
         {
             this.AddViolation(tokenNode.Value, tokenNode.Value.LineNumber, "CodeMustNotContainHardcodedStrings");
         }
     }
-}</pre></td></tr></table></span></div>
+}
+```
+</pre></td></tr></table></span></div>
         </p>
         <p>
           The code example above iterates through all of the code in the document and flags a custom rule violation if
@@ -158,6 +176,8 @@ public override void AnalyzeDocument(CodeDocument document)
       </div>
     <h1 class="heading"><span onclick="ExpandCollapse(exampleToggle)" style="cursor:default;" onkeypress="ExpandCollapse_CheckKey(exampleToggle, event)" tabindex="0">Example</span></h1><div id="exampleSection" class="section" name="collapseableSection" style="">
       <div class="code"><span codeLanguage="other"><table width="100%" cellspacing="0" cellpadding="0"><tr><th><span class="copyCode" onclick="CopyCode(this)" onkeypress="CopyCode_CheckKey(this, event)" onmouseover="ChangeCopyCodeIcon(this)" onmouseout="ChangeCopyCodeIcon(this)" tabindex="0">Code</span></th></tr><tr><td colspan="2"><pre>
+
+```csharp
 // Checks for the presence of access modifiers on all elements.
 [SourceAnalyzer(typeof(CsParser))]
 public class AccessModifiers : SourceAnalyzer
@@ -165,19 +185,19 @@ public class AccessModifiers : SourceAnalyzer
     public AccessModifiers()
     {
     }
- &nbsp; &nbsp;
+
     public override void AnalyzeDocument(CodeDocument document)
     {
         CsDocument csdocument = (CsDocument)document;
-        if (csdocument.RootElement != null &amp;&amp; !csdocument.RootElement.Generated)
+        if (csdocument.RootElement != null && !csdocument.RootElement.Generated)
         {
             csdocument.WalkDocument(
-                new CodeWalkerElementVisitor&lt;object&gt;(this.VisitElement),
+                new CodeWalkerElementVisitor<object>(this.VisitElement),
                 null,
                 null);
         }
     }
- &nbsp; &nbsp;
+
     private bool VisitElement(CsElement element, CsElement parentElement, object context)
     {
         // Make sure this element is not generated.
@@ -190,7 +210,9 @@ public class AccessModifiers : SourceAnalyzer
             }
         }
     }
-}</pre></td></tr></table></span></div>
+}
+```
+</pre></td></tr></table></span></div>
     </div>
 </div>
     </div>
